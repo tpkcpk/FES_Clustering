@@ -49,3 +49,7 @@ python FES_Clustering_github.py dts="['traj1.csv','traj2.csv']"
 For puckering analysis, the default map file is `mp_p_label.npz`.
 Keep this file outside the repository if it is large or dataset-specific.
 
+### Input files
+
+- `info_dat.csv` — Example input data file.
+- `mp_p_label.npz` — Six-membered ring puckering label file used for conformational classification.
