@@ -49,12 +49,3 @@ python FES_Clustering_github.py dts="['traj1.csv','traj2.csv']"
 For puckering analysis, the default map file is `mp_p_label.npz`.
 Keep this file outside the repository if it is large or dataset-specific.
 
-## Repository contents
-
-The repository should contain the analysis code and documentation.
-Large trajectory files, input datasets, generated maps, and generated figures
-should generally not be committed.
-
-## License
-
-Add the appropriate license for your project before public release.
