@@ -3,6 +3,17 @@
 Analysis workflow for free-energy surface (FES) basin detection, map
 labeling, trajectory state assignment, and state-transition statistics.
 
+## Overview
+
+This program is designed for automated conformational basin analysis of glycans.
+
+By default, the analysis uses:
+- All two-dimensional glycosidic torsion-angle combinations, `[phi, psi]`
+- One-dimensional `omega` torsion angles
+- Six-membered ring puckering labels
+
+The program automatically identifies and characterizes conformational basins from these structural descriptors.
+
 ## Requirements
 
 - Python 3
